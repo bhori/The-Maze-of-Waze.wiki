@@ -5,25 +5,25 @@ Ex3 is java project, it include 6 packages:
 
 dataStructure:                 
 # node_data(interface)  
-# "Node":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/dataStructure/Node.html
-
+# "Node":https://github.com/bhori/Ex2/wiki/Node
 # edge_data(interface)
-# "Edge":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/dataStructure/Edge.html
+# "Edge":https://github.com/bhori/Ex2/wiki/Edge
 
 # graph(interface)
-# "DGraph":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/dataStructure/DGraph.html
+# "DGraph":https://github.com/bhori/Ex2/wiki/DGraph
+
 
 algorithms:
 # graph_algorithms(interface)
-# "Graph_Algo":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/algorithms/Graph_Algo.html
+# "Graph_Algo":https://github.com/bhori/Ex2/wiki/Graph_Algo
 
 gameClient:
-# "Fruit":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/Fruit.html
-# "Robot":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/Robot.html
-# "GameManager":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/GameManager.html
-# "GameThread":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/GameThread.html
-# "MyGameGui":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/MyGameGui.html
-# "KML_Logger":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/KML_Logger.html
+# "Fruit":https://user-images.githubusercontent.com/57112759/72819258-9f51cd80-3c75-11ea-902c-8db7c538d0b1.png
+# "Robot":https://user-images.githubusercontent.com/57112759/72819322-b7295180-3c75-11ea-9c05-d0d82839c1b7.png
+# "GameManager":https://user-images.githubusercontent.com/57112759/72819317-b690bb00-3c75-11ea-8d8e-503b81250ff5.png
+# "GameThread":https://user-images.githubusercontent.com/57112759/72819323-b7295180-3c75-11ea-8800-10e6e0afb69c.png
+# "MyGameGui":https://user-images.githubusercontent.com/57112759/72819320-b7295180-3c75-11ea-84a6-6bc895a04e50.png
+# "KML_Logger":https://user-images.githubusercontent.com/57112759/72819319-b690bb00-3c75-11ea-8acb-e90086c20b91.png
 
 gui:
 # "Graph_Gui":https://github.com/bhori/Ex2/wiki/Graph_Gui
