@@ -1,6 +1,12 @@
 **Welcome to the Ex3 wiki!**
 
-Ex3 is java project, it include 6 packages:
+!https://user-images.githubusercontent.com/57112759/72820878-57807580-3c78-11ea-8066-8683df0e8db4.png!
+
+
+
+
+
+Ex3 is java project, include 6 packages:
 
 
 dataStructure:                 
