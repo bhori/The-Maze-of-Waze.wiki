@@ -37,6 +37,10 @@ gui:
 tests:
 # DGraphTest
 # Graph_AlgoTest
+# FruitTest
+# GameManagerTest
+# MyGameGUITest
+# RobotTest
 
 utils:
 # MyMinHeap- useful for the Graph_Algo methods, shortPath and TSP.
