@@ -45,5 +45,4 @@ utils:
 # StdDraw- useful for Graph_Gui.
 # Range- useful for Graph_Gui.
   
-*Getting Started:*
-At the start you need to clone the project. To the project has folder with the name "lib" that include 5 jars that must be added to the path of the software used.
+
