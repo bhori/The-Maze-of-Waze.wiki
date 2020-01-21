@@ -6,7 +6,7 @@
 
 
 
-Ex3 is java project, include 6 packages:
+Ex3 is java project creates a game app, has a track, robots and fruits, each fruit has value and the purpose of the game is to accumulate as many points as possible by eating fruits according to the amount of fruits eaten and according to their value, also each edge in the track has a weight that determines how long it takes to pass through that edge, and robots have speed which costs as the robot eats more fruits. To this game has 24 steps, so there is a difference between the track, the weights on the edges, the amount of robots and the fruit.In the end of the game you can save the game as KML file and so watch it in Google Earth.The game build is based on a directed graph that you can to execute algorithms on him.The project include 6 packages:
 
 
 dataStructure:                 
