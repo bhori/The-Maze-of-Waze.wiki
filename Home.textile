@@ -1,26 +1,30 @@
 **Welcome to the Ex3 wiki!**
 
-Ex3 is java project it include 6 packages:
+Ex3 is java project, it include 6 packages:
 
 
 dataStructure:                 
 # node_data(interface)  
-# "Node":https://github.com/bhori/Ex2/wiki/Node
+# "Node":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/dataStructure/Node.html
+
 # edge_data(interface)
-# "Edge":https://github.com/bhori/Ex2/wiki/Edge
+# "Edge":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/dataStructure/Edge.html
+
 # graph(interface)
-# "DGraph":https://github.com/bhori/Ex2/wiki/DGraph
+# "DGraph":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/dataStructure/DGraph.html
 
 algorithms:
 # graph_algorithms(interface)
-# "Graph_Algo":https://github.com/bhori/Ex2/wiki/Graph_Algo
+# "Graph_Algo":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/algorithms/Graph_Algo.html
+
 gameClient:
-# Fruit
-# Robot
-# GameManager
-# GameThread
-# MyGameGui
-# KML_Logger
+# "Fruit":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/Fruit.html
+# "Robot":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/Robot.html
+# "GameManager":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/GameManager.html
+# "GameThread":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/GameThread.html
+# "MyGameGui":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/MyGameGui.html
+# "KML_Logger":https://github.com/bhori/Ex3/blob/master/doc/javaDoc/gameClient/KML_Logger.html
+
 gui:
 # "Graph_Gui":https://github.com/bhori/Ex2/wiki/Graph_Gui
 
