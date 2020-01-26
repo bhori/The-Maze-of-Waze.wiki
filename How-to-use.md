@@ -3,9 +3,10 @@
 At the start you need to clone the project. To the project has folder with the name "lib" that include 5 jars that must be added to the path of the software used.
 
 There are two options for running a game, with a graphical window and without a graphical window.
-1. If you want to run the game without a graphical window all you have to do is to create an object from GameManager class with a specific scenario and then call the automaticGame() function from that object.
+1. If you want to run the game without a graphical window all you have to do is to login to the server (see the example below), create an object from GameManager class with a specific scenario and then call the automaticGame() function from that object.
 It is looks like that:
  try{
+  Game_Server.login(your id);
   GameManager <name> = new GameManager(scenario number);
   <name>.automaticGame();
   } catch (FileNotFoundException e){
