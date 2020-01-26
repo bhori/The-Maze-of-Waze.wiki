@@ -20,3 +20,14 @@ Note that the scenario selection depends on the stage of the user.
 ![](https://user-images.githubusercontent.com/57112759/72841804-cfae6180-3c9f-11ea-8856-27a1335bc8e0.png)
 After selecting the scenario it will be displayed on the screen and you will have to choose whether to play automatic or manual play and then the game will start according to your choice.![](https://user-images.githubusercontent.com/57112759/72841806-d046f800-3c9f-11ea-9ce1-73ca963f0c51.png)
 When the game is over, the final result will be displayed on the screen And you will be able to save the game ending as a KML file. ![](https://user-images.githubusercontent.com/57112759/72841808-d046f800-3c9f-11ea-85c3-fe300034ddc3.png)
+
+**Information for the user:**
+
+You can see your status in the game with the following options: 
+1. How many games you have played so far.
+2. How many games you played at a specific stage.
+3. What is your best result for each stage.
+4. What is your class position for each stage.
+![](https://github.com/bhori/Ex3/blob/master/images/myResults.png)
+![](https://github.com/bhori/Ex3/blob/master/images/login2.png)
+![](https://github.com/bhori/Ex3/blob/master/images/myResultsOptions.png)
